@@ -2,6 +2,8 @@
 
 A native macOS database client. Swift, AppKit, SwiftUI — not a web view in a wrapper.
 
+![Kakia DB workspace: SQL editor, results grid and row inspector](docs/screenshots/workspace.png)
+
 Kakia DB is one of several macOS apps we are building at [Kakia](https://kakia.dev). The through-line is the same for all of them: **high-quality, performant, native software that feels like it belongs on the Mac.**
 
 That means real process and memory budgets, AppKit where SwiftUI would lie (results grids, text editing), talking to databases without a cloud proxy, and shipping a small binary. Electron is a non-goal. “It works in the browser” is a non-goal. The machine in front of you is the product surface.
@@ -37,6 +39,21 @@ SQL Server, Cassandra, and DuckDB are recognized in URIs but not implemented yet
 - **Connections** — URI or fields, TLS modes, Wrangler-aware D1, passwords in macOS Keychain — not in the saved URI.
 
 macOS 13+, Swift 5.8 toolchain. Bundle with `./bundle.sh`.
+
+---
+
+## Screenshots
+
+| | |
+|---|---|
+| ![ER diagram](docs/screenshots/er-diagram.png) | ![MongoDB documents](docs/screenshots/mongodb.png) |
+| ER diagram with table inspector | MongoDB documents |
+| ![Results chart](docs/screenshots/chart.png) | ![Command palette](docs/screenshots/command-palette.png) |
+| Results as a chart | Command palette (`⌘P`) |
+| ![Aggregation pipeline](docs/screenshots/aggregation.png) | ![Cloudflare D1 connection](docs/screenshots/d1.png) |
+| MongoDB aggregation pipeline | Connecting to Cloudflare D1 |
+
+<sub>These are design renders of the interface. Captures from the built app will replace them.</sub>
 
 ---
 
