@@ -73,6 +73,12 @@ swift run DBExplorer    # development
 ./create_dmg.sh         # installer
 ```
 
+## Contributing
+
+**We only accept LLM-generated changes.** We do not accept human-written code, including tests.
+See the [contribution guide](CONTRIBUTING.md) for the required authorship declaration and PR
+checklist.
+
 ---
 
 ## License
